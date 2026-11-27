@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio Académico Digital</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Cabeza -->
+    <header>
+        <h1>Servicio Académico Digital</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#inicio">Inicio</a>
+                </li>
+                <li>
+                    <a href="#beneficios">Beneficios</a>
+                </li>
+                <li>
+                    <a href="#estadisticas">Resultados</a>
+                </li>
+                <li>
+                    <a href="#galeria">Galeria</a>
+                </li>
+                <li>
+                    <a href="#contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Cuerpo -->
+    <main>
+        <section id="inicio">
+            <h2>Formación para el futuro</h2>
+            <p>
+                Este servicio académico busca brindar información clara sobre oportunidades de formación tecnológica para estudiantes.
+            </p>
+
+            <img src="img/chico_estudiando_leyendo.jpg" alt="Estudiante joven en computadora">
+        </section>
+
+        <section id="beneficios">
+            <h2>Beneficios principales</h2>
+
+            <!-- Contenedor Flexbox: fila en escritorio, columna en móvil -->
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <span class="icono-tarjeta" aria-hidden="true">🛠️</span>
+                    <h3>Aprendizaje práctico</h3>
+                    <p>Desarrolla habilidades mediante actividades aplicadas al mundo real.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono-tarjeta" aria-hidden="true">📚</span>
+                    <h3>Contenido actualizado</h3>
+                    <p>Temas que responden a las exigencias tecnológicas del mercado.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono-tarjeta" aria-hidden="true">💻</span>
+                    <h3>Acceso flexible</h3>
+                    <p>Material disponible desde distintos dispositivos 24/7.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="estadisticas">
+            <h2>Nuestros resultados</h2>
+            <p>Más del 95% de nuestros egresados mejora su rendimiento académico y se inserta al mercado laboral.</p>
+        </section>
+
+        <section id="galeria">
+            <h2>Nuestras instalaciones</h2>
+            <div class="contenedor-galeria">
+
+                <a href="#modal-foto1" class="enlace-galeria">
+                    <img src="img/galeria-imagen-1.jpg" alt="Laboratorio de cómputo" class="img-galeria">
+                </a>
+                <div id="modal-foto1" class="modal-difuminado">
+                    <a href="#galeria" class="btn-cerrar" aria-label="Cerrar">X</a>
+                    <img src="img/galeria-imagen-1.jpg" alt="Laboratorio de cómputo">
+                </div>
+
+                <a href="#modal-foto2" class="enlace-galeria">
+                    <img src="img/galeria-imagen-2.jpg" alt="Profesor en clase" class="img-galeria">
+                </a>
+                <div id="modal-foto2" class="modal-difuminado">
+                    <a href="#galeria" class="btn-cerrar" aria-label="Cerrar">X</a>
+                    <img src="img/galeria-imagen-2.jpg" alt="Profesor en clase">
+                </div>
+
+                <a href="#modal-foto3" class="enlace-galeria">
+                    <img src="img/galeria-imagen-3.jpg" alt="Alumnos trabajando en equipo" class="img-galeria">
+                </a>
+                <div id="modal-foto3" class="modal-difuminado">
+                    <a href="#galeria" class="btn-cerrar" aria-label="Cerrar">X</a>
+                    <img src="img/galeria-imagen-3.jpg" alt="Alumnos trabajando en equipo">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <p class="texto-formulario">Déjanos tus datos y un asesor académico se comunicará contigo.</p>
+
+            <form class="formulario" action="#" method="post">
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Torres"
+                        required minlength="3" maxlength="60"
+                        pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]+"
+                        title="Solo letras y espacios (mínimo 3 caracteres)">
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="987654321"
+                        required pattern="9[0-9]{8}"
+                        title="Celular de 9 dígitos que empiece con 9">
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu consulta..."
+                        required minlength="10" maxlength="500"></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+
+    <!-- Extremidades -->
+    <footer>
+        <p>¿Tienes dudas? Contáctanos a: <strong>informes@iempresa.com</strong></p>
+    </footer>
+
+</body>
+</html>
