@@ -111,30 +111,36 @@
 
             <form class="formulario" action="#" method="post">
                 <div class="campo">
-                    <label for="nombre">Nombre completo</label>
+                    <label for="nombre">Nombre completo *</label>
                     <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Torres"
                         required minlength="3" maxlength="60"
                         pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]+"
-                        title="Solo letras y espacios (mínimo 3 caracteres)">
+                        title="Solo letras y espacios (mínimo 3 caracteres)" aria-describedby="ayuda-nombre">
+                    <small id="ayuda-nombre" class="ayuda">Escribe tu nombre y apellidos, solo letras.</small>
                 </div>
 
                 <div class="campo">
-                    <label for="correo">Correo electrónico</label>
-                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                    <label for="correo">Correo electrónico *</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required aria-describedby="ayuda-correo">
+                    <small id="ayuda-correo" class="ayuda">Usa un correo válido, por ejemplo nombre@dominio.com.</small>
                 </div>
 
                 <div class="campo">
-                    <label for="telefono">Teléfono</label>
+                    <label for="telefono">Teléfono *</label>
                     <input type="tel" id="telefono" name="telefono" placeholder="987654321"
                         required pattern="9[0-9]{8}"
-                        title="Celular de 9 dígitos que empiece con 9">
+                        title="Celular de 9 dígitos que empiece con 9" aria-describedby="ayuda-telefono">
+                    <small id="ayuda-telefono" class="ayuda">Celular de 9 dígitos que empiece con 9, sin espacios.</small>
                 </div>
 
                 <div class="campo">
-                    <label for="mensaje">Mensaje</label>
+                    <label for="mensaje">Mensaje *</label>
                     <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu consulta..."
-                        required minlength="10" maxlength="500"></textarea>
+                        required minlength="10" maxlength="500" aria-describedby="ayuda-mensaje"></textarea>
+                    <small id="ayuda-mensaje" class="ayuda">Entre 10 y 500 caracteres.</small>
                 </div>
+
+                <p class="nota-obligatorios">* Campos obligatorios</p>
 
                 <button type="submit" class="btn-enviar">Enviar mensaje</button>
             </form>

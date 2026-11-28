@@ -111,13 +111,14 @@ img:hover {
 .contenedor-tarjetas {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: stretch;
     gap: 24px;
 }
 
 .tarjeta{
-    flex: 1;
+    flex: 1 1 250px;
     text-align: center;
     background-color: var(--color-tarjeta);
     padding: 30px;
@@ -275,6 +276,17 @@ img:hover {
 
 .campo textarea {
     resize: vertical;
+}
+
+/* Mensajes de ayuda: el error no depende solo del color */
+.ayuda {
+    font-size: 0.875rem;
+    color: #475569;
+}
+
+.nota-obligatorios {
+    font-size: 0.875rem;
+    color: #475569;
 }
 
 .campo input:focus,
